@@ -3,7 +3,7 @@ services:
     image: postgres:17.6
     restart: on-failure
     ports:
-      - "5432:5432"
+      - "5434:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
     environment:
